@@ -1,0 +1,7 @@
+#pragma once
+
+const char* WIFI_SSID = "SEU_WIFI_AQUI";
+const char* WIFI_PASSWORD = "SUA_SENHA_AQUI";
+const char* CLIENT_ID = "SEU_CLIENT_ID_SPOTIFY";
+const char* CLIENT_SECRET = "SEU_CLIENT_SECRET_SPOTIFY";
+const char* REFRESH_TOKEN = "SEU_REFRESH_TOKEN_SPOTIFY";
